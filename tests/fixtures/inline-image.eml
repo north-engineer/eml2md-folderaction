@@ -1,0 +1,57 @@
+From: "Okafor, Sam" <sam@harbor.example>
+To: dana@northwind.example
+Subject: Re: Server room walkthrough
+Date: Tue, 20 Jan 2026 14:05:00 -0500
+Message-ID: <BBB222@harbor.example>
+In-Reply-To: <AAA111@northwind.example>
+References: <AAA111@northwind.example>
+Content-Type: multipart/related; boundary="REL"; type="multipart/alternative"
+MIME-Version: 1.0
+
+--REL
+Content-Type: multipart/alternative; boundary="ALT"
+
+--ALT
+Content-Type: text/plain; charset="utf-8"
+
+Here is the plug I meant:
+
+[cid:plug-photo-1]
+
+And the label on the rack:
+
+[cid:rack-label-1]
+
+Sam
+
+--ALT
+Content-Type: text/html; charset="utf-8"
+
+<html><body><p>Here is the plug I meant:</p>
+<p><img src="cid:plug-photo-1" alt="plug"></p>
+<p>And the label on the rack:</p>
+<p><img src="cid:rack-label-1" alt="rack label"></p>
+<p>Sam</p></body></html>
+
+--ALT--
+
+--REL
+Content-Type: image/png; name="photo.png"
+Content-Disposition: inline; filename="photo.png"
+Content-ID: <plug-photo-1>
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmM
+IQAAAABJRU5ErkJggg==
+
+--REL
+Content-Type: image/jpeg; name="photo.png"
+Content-Disposition: inline; filename="photo.png"
+Content-ID: <rack-label-1>
+Content-Transfer-Encoding: base64
+
+/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0a
+HBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAALCAABAAEBAREA/8QAFAABAAAAAAAA
+AAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8AKp//2Q==
+
+--REL--

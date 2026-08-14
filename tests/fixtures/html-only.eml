@@ -1,0 +1,21 @@
+From: notifications@ticketing.example
+To: Sam Okafor <sam@harbor.example>
+Subject: [Ticket #4021] Rack power question
+Date: Wed, 8 Jul 2026 17:40:09 +0000
+Message-ID: <CCC333@ticketing.example>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><head><style>p{color:red}</style></head><body>
+<h2>Ticket updated</h2>
+<p>A technician replied to <b></b><b>ticket 4021</b>.</p>
+<table><tr><th>Field</th><th>Value</th></tr>
+<tr><td>Priority</td><td>Normal</td></tr>
+<tr><td>Owner</td><td>Jo Park</td></tr></table>
+<ul><li>Confirm the <i>NEMA L5-20</i> receptacle</li>
+<li>Photograph the panel schedule</li></ul>
+<p>Open it here: <a href=3D"https://tickets.example/4021">ticket 4021</a> or =
+visit <a href=3D"https://tickets.example">https://tickets.example</a>.</p>
+<blockquote><p>Original question: which plug is on the UPS?</p></blockquote>
+</body></html>

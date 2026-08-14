@@ -1,0 +1,27 @@
+#!/bin/sh
+# Convert every settled .eml in the given directories.
+#
+# Called by the launchd agent, which fires on any change in a watched folder --
+# including while a file is still being copied in. Each candidate is measured
+# twice before conversion so half-written messages are left for the next run.
+set -u
+
+here=$(cd "$(dirname "$0")/.." && pwd)
+settle=${EML2MD_SETTLE:-2}
+
+if [ "$#" -eq 0 ]; then
+    echo "usage: eml2md-watch DIR [DIR...]" >&2
+    exit 2
+fi
+
+for dir in "$@"; do
+    [ -d "$dir" ] || continue
+    for eml in "$dir"/*.eml "$dir"/*.EML; do
+        [ -f "$eml" ] || continue
+        before=$(stat -f%z "$eml" 2>/dev/null) || continue
+        sleep "$settle"
+        after=$(stat -f%z "$eml" 2>/dev/null) || continue
+        [ "$before" = "$after" ] && [ "$after" -gt 0 ] || continue
+        "$here/bin/eml2md" "$eml" --quiet
+    done
+done

@@ -1,0 +1,7 @@
+#!/bin/sh
+# Run eml2md straight from a checkout, with no install step.
+set -e
+here=$(cd "$(dirname "$0")/.." && pwd)
+PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH
+exec "${EML2MD_PYTHON:-/usr/bin/python3}" -m eml2md "$@"

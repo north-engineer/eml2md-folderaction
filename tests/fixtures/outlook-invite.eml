@@ -1,0 +1,82 @@
+Return-Path: <dana@northwind.example>
+From: Dana Reyes <dana@northwind.example>
+To: Sam Okafor <sam@harbor.example>, Jo Park <jo@NORTHWIND.example>
+Cc: "Ops, Team" <ops@harbor.example>
+Subject: Server room walkthrough
+Date: Mon, 19 Jan 2026 08:15:42 +0000
+Message-ID: <AAA111@northwind.example>
+Content-Type: multipart/mixed; boundary="OUTER"
+MIME-Version: 1.0
+
+--OUTER
+Content-Type: multipart/alternative; boundary="INNER"
+
+--INNER
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Team,
+
+Walkthrough is on the calendar. Agenda attached.
+
+Thanks,
+Dana
+
+Dana Reyes  :  555-0100  :  dana@northwind.example<mailto:dana@northwind.example>  :  www.northwind.example<http://www.northwind.example/>
+
+--INNER
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html><body><p>Team,</p><p>Walkthrough is on the calendar. Agenda attached.</p>
+<p>Thanks,<br>Dana</p></body></html>
+
+--INNER--
+
+--OUTER
+Content-Type: text/calendar; method=REQUEST; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+BEGIN:VCALENDAR
+METHOD:REQUEST
+PRODID:-//Microsoft Corporation//Outlook 16.0 MIMEDIR//EN
+VERSION:2.0
+BEGIN:VTIMEZONE
+TZID:Eastern Standard Time
+BEGIN:STANDARD
+DTSTART:16011104T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+RRULE:FREQ=YEARLY;INTERVAL=1;BYDAY=1SU;BYMONTH=11
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:16010311T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;INTERVAL=1;BYDAY=2SU;BYMONTH=3
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+ORGANIZER;CN=Dana Reyes:mailto:dana@northwind.example
+ATTENDEE;CN=Sam Okafor;RSVP=TRUE:mailto:sam@harbor.example
+ATTENDEE;CN=Jo Park:mailto:jo@northwind.example
+SUMMARY;LANGUAGE=en-US:Server room walkthrough
+DTSTART;TZID=Eastern Standard Time:20260119T090000
+DTEND;TZID=Eastern Standard Time:20260119T100000
+UID:040000008200E00074C5B7101A82E008000000001234
+RRULE:FREQ=MONTHLY;INTERVAL=1;BYDAY=3MO
+LOCATION:Third floor IT closet\, 100 Main St
+DESCRIPTION:Bring the rack drawings.
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
+
+--OUTER
+Content-Type: application/pdf; name="Walkthrough Agenda.pdf"
+Content-Disposition: attachment; filename="Walkthrough Agenda.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZz4+ZW5kb2JqCnRyYWlsZXI8PC9Sb290IDEg
+MCBSPj4KJSVFT0YK
+
+--OUTER--
